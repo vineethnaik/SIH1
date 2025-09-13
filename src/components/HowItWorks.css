@@ -1,0 +1,54 @@
+.how-it-works {
+  background: #f4fcfa;
+  padding: 64px 0 48px 0;
+  text-align: center;
+}
+.hiw-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #163d33;
+  margin-bottom: 44px;
+  letter-spacing: 0.01em;
+}
+.hiw-steps {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.hiw-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px 0 rgba(44, 62, 80, 0.06);
+  padding: 38px 32px 32px 32px;
+  min-width: 320px;
+  max-width: 370px;
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+  border: 1px solid #e3f0ea;
+}
+.hiw-number {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #dbeafe;
+  margin-bottom: 10px;
+  letter-spacing: 0.04em;
+}
+.hiw-step-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #163d33;
+  margin-bottom: 10px;
+}
+.hiw-step-desc {
+  font-size: 1.05rem;
+  color: #6b9080;
+  margin-bottom: 0;
+}
+@media (max-width: 900px) {
+  .hiw-steps { flex-direction: column; gap: 24px; align-items: center; }
+  .hiw-card { min-width: 0; width: 90%; }
+}

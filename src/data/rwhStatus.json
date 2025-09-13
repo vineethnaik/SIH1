@@ -1,0 +1,56 @@
+[
+  {
+    "id": "IN-UP",
+    "name": "Uttar Pradesh",
+    "status": "implemented",
+    "rainfall_mm": 990,
+    "aquifer": "Alluvial",
+    "suggested_structures": ["Recharge Pit", "Percolation Tank"],
+    "notes": "High population areas prioritized for rooftop RWH." 
+  },
+  {
+    "id": "IN-MH",
+    "name": "Maharashtra",
+    "status": "feasible",
+    "rainfall_mm": 1130,
+    "aquifer": "Basalt (Deccan Traps)",
+    "suggested_structures": ["Check Dam", "Recharge Shaft"],
+    "notes": "Focus on semi-arid districts for implementation." 
+  },
+  {
+    "id": "IN-RJ",
+    "name": "Rajasthan",
+    "status": "needed",
+    "rainfall_mm": 530,
+    "aquifer": "Sandstone / Hard rock",
+    "suggested_structures": ["Taanka", "Percolation Pit"],
+    "notes": "Low rainfall; traditional systems can be revived." 
+  },
+  {
+    "id": "IN-KA",
+    "name": "Karnataka",
+    "status": "implemented",
+    "rainfall_mm": 1240,
+    "aquifer": "Crystalline / Sedimentary mix",
+    "suggested_structures": ["Recharge Well", "Farm Pond"],
+    "notes": "Urban compliance improving." 
+  },
+  {
+    "id": "IN-TN",
+    "name": "Tamil Nadu",
+    "status": "implemented",
+    "rainfall_mm": 945,
+    "aquifer": "Hard rock / Coastal alluvium",
+    "suggested_structures": ["Recharge Shaft", "Recharge Well"],
+    "notes": "State-wide RWH mandate supportive." 
+  },
+  {
+    "id": "IN-GJ",
+    "name": "Gujarat",
+    "status": "feasible",
+    "rainfall_mm": 820,
+    "aquifer": "Alluvial / Basalt",
+    "suggested_structures": ["Check Dam", "Recharge Trench"],
+    "notes": "Industrial usage zones targeted." 
+  }
+]

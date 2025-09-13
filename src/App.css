@@ -1,0 +1,7 @@
+/* Global styles for Jalraksha homepage */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { background:#ffffff; color:#163d33; }
+a { color: inherit; }
+button { font-family: inherit; }
+::selection { background:#0d63ff; color:#fff; }
